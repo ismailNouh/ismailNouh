@@ -1,95 +1,78 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Ismail Nouh Hudhuun, Full-Stack Developer" width="100%">
+</picture>
 
-#  I'm Ismail Nouh Hudhuun
-### 🚀 Full-Stack Web Developer & Tech Instructor
+I am a Software Engineering student at Tima-Ade University. I build web applications with TypeScript, Next.js and Supabase, and I am learning to build AI-powered tools and automations.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=61DAFB&width=500&lines=Full-Stack+Web+Developer;Python+%26+JavaScript+Expert;AI+Automation+%26+APIs;Tech+Instructor+%26+Educator)](https://git.io/typing-svg)
+## Featured projects
 
----
+### Hudhuun Digital Services: website and admin
 
-p><a href="https://github.com/ismailNouh"><img src="https://img.shields.io/github/followers/ismailNouh?style=social" alt="Followers"></a>
-<a href="https://github.com/ismailNouh?tab=repositories"><img src="https://img.shields.io/github/stars/ismailNouh?style=social" alt="Stars"></a></p>
+A company website with a contact form and a staff admin for services, site content, messages and team roles. Access rules are enforced in the application and again in the database with Row Level Security.
 
-</div>
+- **Stack:** Next.js, TypeScript, Tailwind CSS, Supabase
+- **Quality:** 185 unit tests, with type checks, linting and builds run in GitHub Actions
+- **Status:** Private repository, not yet deployed
 
----
+### [College Management System](https://github.com/ismailNouh/collage-management-system)
 
-### 👨‍💻 About Me
+A Python console program to register, view, update and delete student records, saved in a local SQLite database.
 
-* 🎓 **Role:** Full-Stack Developer with strong experience in Python, JavaScript, React, and modern backend architectures.
-* 🎓 **Education:** Faculty of Computing & Informatics, Software Engineering Student at Tima-Ade University.
-* 💼 **Experience:** 2+ years of building full-stack Web Applications, REST APIs, and digital technology solutions.
-* 🤖 **Specialization:** Web Systems, Workflow & AI Automation (n8n, Zapier), and Database Design.
-* 💡 **Mission:** Building robust digital solutions and mentoring the next generation of Somali tech professionals.
+- **Stack:** Python, SQLite, pytest
+- **Status:** Working console version for one user at a time
 
----
+![Last commit](https://img.shields.io/github/last-commit/ismailNouh/collage-management-system?style=flat&color=075E16&labelColor=1F232D)
 
-### 🛠️ Tech Stack & Skills
+### [Public Services Website](https://github.com/ismailNouh/Ministry-of-Public-Services) (Unofficial Student Demo)
 
-<p align="center">
-  <b>Languages & Core:</b><br>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+A responsive single-page layout built for front-end practice. It is not affiliated with any government.
 
-<p align="center">
-  <b>Frameworks & Libraries:</b><br>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
+- **Stack:** HTML, CSS, JavaScript
+- **Status:** Static demo with fictional content
 
-<p align="center">
-  <b>Databases & DevOps / Tools:</b><br>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-FF6584?style=for-the-badge&logo=n8n&logoColor=white" />
-</p>
+![Last commit](https://img.shields.io/github/last-commit/ismailNouh/Ministry-of-Public-Services?style=flat&color=075E16&labelColor=1F232D)
 
----
+## Technologies
 
-### 📂 Featured Repositories
+### Used in my projects
 
-| Repository | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [**collage-management-system**](https://github.com/ismailNouh/collage-management-system) | Python-based Academic Management System. | `Python` `Database` |
-| [**fullstack-website**](https://github.com/ismailNouh/fullstack-website) | Modern responsive layout built with web technologies. | `HTML` `CSS` `Tailwind` `JS` |
-| [**ismailNouh**](https://github.com/ismailNouh/ismailNouh) | Personal GitHub Profile README. | `Markdown` |
+**Frontend**
 
----
+<img src="./assets/stack/typescript.svg" alt="TypeScript" height="24">
+<img src="./assets/stack/react.svg" alt="React" height="24">
+<img src="./assets/stack/nextdotjs.svg" alt="Next.js" height="24">
+<img src="./assets/stack/tailwindcss.svg" alt="Tailwind CSS" height="24">
+<img src="./assets/stack/javascript.svg" alt="JavaScript" height="24">
+<img src="./assets/stack/html5.svg" alt="HTML5" height="24">
+<img src="./assets/stack/css.svg" alt="CSS3" height="24">
 
-### 📊 GitHub Activity & Analytics
+**Backend and data**
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ismailNouh&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Ismail Nouh GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismailNouh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-</p>
+<img src="./assets/stack/supabase.svg" alt="Supabase" height="24">
+<img src="./assets/stack/postgresql.svg" alt="PostgreSQL" height="24">
+<img src="./assets/stack/python.svg" alt="Python" height="24">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ismailNouh&theme=tokyonight&hide_border=true" alt="Ismail Nouh Streak" width="98%" />
-</p>
+**Testing and tools**
 
----
+<img src="./assets/stack/vitest.svg" alt="Vitest" height="24">
+<img src="./assets/stack/githubactions.svg" alt="GitHub Actions" height="24">
+<img src="./assets/stack/git.svg" alt="Git" height="24">
 
-### ⚡ Contribution Graph
+### Currently learning
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ismailNouh&theme=tokyonight" alt="Ismail Nouh Contribution Graph" width="100%" />
-</p>
+I have no public project for these yet.
 
----
+<img src="./assets/stack/nodedotjs.svg" alt="Node.js" height="24">
+<img src="./assets/stack/php.svg" alt="PHP" height="24">
+<img src="./assets/stack/mysql.svg" alt="MySQL" height="24">
+<img src="./assets/stack/rust.svg" alt="Rust" height="24">
+<img src="./assets/stack/docker.svg" alt="Docker" height="24">
+<img src="./assets/stack/n8n.svg" alt="n8n" height="24">
+<img src="./assets/stack/claude.svg" alt="Claude Code" height="24">
 
-### 📫 Connect & Collaborate
+I am also studying REST API design and AI agents.
 
-<p align="left">
-  <a href="https://github.com/ismailNouh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
+## Contact
+
+LinkedIn: [Ismail Nouh Hudhuun](https://www.linkedin.com/in/ismail-nouh-3b071641b/)
