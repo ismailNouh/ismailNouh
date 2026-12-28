@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Ismail Nouh Hudhuun, Full-Stack Developer">
+<rect width="1200" height="300" rx="16" fill="#1F232D"/>
+<g fill="none" stroke-width="5" stroke-linecap="round">
+<path stroke="#3FA551" d="M890 220H1200"/>
+<path stroke="#3FA551" d="M930 220C975 220 965 150 1010 150H1080C1125 150 1115 220 1160 220"/>
+<path stroke="#FCC90E" d="M1010 150C1050 150 1045 80 1085 80H1200"/>
+</g>
+<g fill="#1F232D" stroke-width="5"><g stroke="#3FA551"><circle cx="930" cy="220" r="10"/><circle cx="1010" cy="150" r="10"/><circle cx="1080" cy="150" r="10"/><circle cx="1160" cy="220" r="10"/></g>
+<circle cx="1110" cy="80" r="10" stroke="#FCC90E"/></g>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="64" y="152" font-size="76" font-weight="700" fill="#FFFFFF" textLength="770" lengthAdjust="spacingAndGlyphs">Ismail Nouh Hudhuun</text>
+<text x="67" y="214" font-size="38" fill="#C9D1D9">Full-Stack Developer</text></g>
+</svg>
